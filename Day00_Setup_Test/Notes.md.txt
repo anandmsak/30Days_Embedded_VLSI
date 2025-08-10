@@ -1,0 +1,16 @@
+# Day 0 – Setup & Blink Test
+
+## ✅ Tasks Completed
+- Installed Arduino IDE
+- Installed PSpice & Logisim
+- Created Tinkercad account
+- Tested Arduino Blink code in Tinkercad
+- Compiled code successfully in Arduino IDE (No hardware used)
+
+## 🔗 Simulation Link
+https://www.tinkercad.com/things/89X9kmVuJ9r/editel?sharecode=ZHjuvvVkAyCO9VLBN60q__C7XAZWWZt17FTcvqbTDZE
+
+## 📸 Screenshot
+👇
+
+---
